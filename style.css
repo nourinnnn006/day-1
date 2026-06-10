@@ -1,0 +1,25 @@
+h1{
+    color :rgb(134, 13, 171);
+    font-size: 50px;
+    text-align: center;
+}
+p{
+    color: rgb(184, 104, 6);
+    font-size: 20px;
+    text-align: center;
+}
+.blue{
+    color: rgb(255, 0, 179);
+    font-size: large;
+
+}
+.blue:hover{
+    color: rgb(0, 255, 255);
+    font-size: larger;
+}
+ul li a {
+    display: block;
+    color: #b84040;
+    text-align: center;
+    padding: 14px 16px;
+}
